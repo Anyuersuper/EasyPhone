@@ -37,6 +37,7 @@
 
             <ImageView
                 android:id="@+id/image1"
+                android:src="@drawable/img1"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -50,6 +51,7 @@
 
             <ImageView
                 android:id="@+id/image2"
+                android:src="@drawable/img2"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -73,6 +75,7 @@
 
             <ImageView
                 android:id="@+id/image3"
+                android:src="@drawable/img3"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
@@ -86,6 +89,7 @@
 
             <ImageView
                 android:id="@+id/image4"
+                android:src="@drawable/img4"
                 android:layout_width="0dp"
                 android:layout_height="match_parent"
                 android:layout_weight="1"
